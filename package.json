@@ -1,6 +1,9 @@
 {
-  "name": "ai-event-organiser",
-  "version": "0.1.0",
+    "name": "ai-event-organiser",
+  "description": "Full-stack AI-powered event platform: discover events, create them with AI, register with QR tickets, and manage check-ins from one dashboard.",
+  "homepage": "https://github.com/daveontrack/AI-EVENT-ORGANISER",
+  "keywords": ["nextjs", "react", "convex", "clerk", "ai", "events", "tailwind"],
+  "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
